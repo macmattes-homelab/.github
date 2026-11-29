@@ -22,7 +22,13 @@ frontend, Dash-app hosting and a one-command stack bootstrap.
     <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/pipelines.jpg" alt="Pipeline runs"></td>
     <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/storage.jpg" alt="Storage backends: MinIO, SeaweedFS, Seafile, PostgreSQL"></td>
   </tr>
+  <tr>
+    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/dataset-table.jpg" alt="Dataset preview as a table"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/dataset-files.jpg" alt="Dataset stored as Parquet files"></td>
+  </tr>
 </table>
+
+Each dataset can be inspected two ways: the underlying Parquet files per version, and a table preview with column filters.
 
 <details>
 <summary>Dark theme</summary>

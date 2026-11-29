@@ -16,11 +16,11 @@ frontend, Dash-app hosting and a one-command stack bootstrap.
 <table>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/lineage.jpg" alt="Pipeline lineage (DAG)"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/project-app.jpg" alt="Project detail with repo and app"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/project-app.jpg" alt="Project detail: Dash app plus its analysis repo with pipelines"></td>
   </tr>
   <tr>
     <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/pipelines.jpg" alt="Pipeline runs"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/storage.jpg" alt="Storage backends"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/storage.jpg" alt="Storage backends: MinIO, SeaweedFS, Seafile, PostgreSQL"></td>
   </tr>
 </table>
 

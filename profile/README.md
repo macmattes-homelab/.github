@@ -1,7 +1,35 @@
 # HomeLab
 
-Self-hosted HomeLab stack: a Python core toolkit, a self-service web frontend,
-Dash app base images and templates for analysis projects.
+Self-hosted platform for data-analysis work: a Python core library, a web
+frontend, Dash-app hosting and a one-command stack bootstrap.
+
+![HomeLab frontend — project overview](docs/assets/dashboard-light.jpg)
+
+## What it does
+
+- **Projects** — one git repo becomes one analysis project with branches, pipelines and datasets.
+- **Pipelines & lineage** — DAG view per pipeline, with step status, dataset age/size and left-to-right or top-to-bottom layout.
+- **Apps** — Dash apps are built from a repo, deployed as containers and routed per path.
+- **Storage** — SeaweedFS/S3, Delta Lake and SQL mirror backends behind one API.
+- **Secrets** — everything is Vault-backed; nothing sensitive lives in the repos or the images.
+
+<table>
+  <tr>
+    <td width="50%"><img src="docs/assets/lineage.jpg" alt="Pipeline lineage (DAG)"></td>
+    <td width="50%"><img src="docs/assets/project-app.jpg" alt="Project detail with repo and app"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="docs/assets/pipelines.jpg" alt="Pipeline runs"></td>
+    <td width="50%"><img src="docs/assets/storage.jpg" alt="Storage backends"></td>
+  </tr>
+</table>
+
+<details>
+<summary>Dark theme</summary>
+
+![HomeLab frontend — dark theme](docs/assets/dashboard-dark.jpg)
+
+</details>
 
 ## Repositories
 

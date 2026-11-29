@@ -3,7 +3,7 @@
 Self-hosted platform for data-analysis work: a Python core library, a web
 frontend, Dash-app hosting and a one-command stack bootstrap.
 
-![HomeLab frontend — project overview](docs/assets/dashboard-light.jpg)
+![HomeLab frontend — project overview](https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/dashboard-light.jpg)
 
 ## What it does
 
@@ -15,19 +15,19 @@ frontend, Dash-app hosting and a one-command stack bootstrap.
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/assets/lineage.jpg" alt="Pipeline lineage (DAG)"></td>
-    <td width="50%"><img src="docs/assets/project-app.jpg" alt="Project detail with repo and app"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/lineage.jpg" alt="Pipeline lineage (DAG)"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/project-app.jpg" alt="Project detail with repo and app"></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/assets/pipelines.jpg" alt="Pipeline runs"></td>
-    <td width="50%"><img src="docs/assets/storage.jpg" alt="Storage backends"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/pipelines.jpg" alt="Pipeline runs"></td>
+    <td width="50%"><img src="https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/storage.jpg" alt="Storage backends"></td>
   </tr>
 </table>
 
 <details>
 <summary>Dark theme</summary>
 
-![HomeLab frontend — dark theme](docs/assets/dashboard-dark.jpg)
+![HomeLab frontend — dark theme](https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/dashboard-dark.jpg)
 
 </details>
 

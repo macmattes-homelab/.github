@@ -3,6 +3,9 @@
 Self-hosted platform for data-analysis work: a Python core library, a web
 frontend, Dash-app hosting and a one-command stack bootstrap.
 
+Maintained by [@macmattes](https://github.com/macmattes) · the same stack is what
+runs this organisation's own infrastructure.
+
 ![HomeLab frontend — project overview](https://raw.githubusercontent.com/macmattes-homelab/.github/main/docs/assets/dashboard-light.jpg)
 
 ## What it does
